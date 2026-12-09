@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 passes visible tests but fails boundary checks in dev clusters (especially chunk:edge_empty) because it skips rejecting empty input or nonpositive size/window and misses contract edge cases.",
+  "lesson": "For chunking, reject empty input and nonpositive size, and keep the final partial batch. For deduplication, preserve first-occurrence encounter order, handle list items, drop the configured sentinel, and support reversing. For moving averages, reject nonpositive windows and windows longer than the input including empty input.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15.0,
+  "predicted_token_change_pct": 12.0
 }
