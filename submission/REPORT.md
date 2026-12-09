@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Giữ ngưỡng chuẩn của lab để tránh nới tiêu chuẩn sau khi thấy kết quả val: `min_net_gain=4` (tăng ròng ≥ +10 pp trên 40 cặp), `max_broken=2` (hạn chế hồi quy), `max_protected_broken=0` và `max_critical=0` (an toàn tuyệt đối cho bài quan trọng và harness), `max_token_increase_pct=20` (tránh nhồi context), `require_significance=false` với `alpha=0.10` (vẫn báo p và CI 90% để tham khảo). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
